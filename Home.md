@@ -10,7 +10,7 @@ Web-Frontend to visualize streaming COLLADA 3D content. This work is sponsored b
 * Copy existing Visualization Frontent code & dev. environment into github
 * Loading of zipped COLLADA files in ThreeJS Framework
 
-Next Meeting: 2017-07-10
+Next Meeting: 2017-07-24
 
 ### Stream 3D geometry examples/RFC's:
 
