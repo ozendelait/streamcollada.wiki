@@ -2,15 +2,16 @@ Web-Frontend to visualize streaming COLLADA 3D content. This work is sponsored b
 
 ### TODO Sascha:
 
-* Streaming of COLLADA Files using HTTP Multiparts
-* State of the Art of streaming geometry data (example: VRML) and common features
+* Write Wiki summary on streaming of COLLADA Files using HTTP Multiparts
+* Investigate & Write summary on State of the Art of streaming geometry data (example: VRML) and common features therein
 
 ### TODO Kevin:
 
-* Copy existing Visualization Frontent code & dev. environment into github
-* Loading of zipped COLLADA files in ThreeJS Framework
+* Improve Visualization Frontent code to support variable user viewpoint within changing mesh streaming
+* Check support of zipped dae by using models with textures
+* Support obj files in addition to dae (only if little effort)
 
-Next Meeting: 2017-07-24
+Next Meeting: 2017-12-04 12h15 Berl.Str
 
 ### Stream 3D geometry examples/RFC's:
 
