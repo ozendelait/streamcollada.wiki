@@ -21,3 +21,11 @@ Next Meeting: 2017-12-04 12h15 Berl.Str
 ### Web-Frontends for visualizing 3D content:
 
 * http://tech.vg.no/demos/webgl-model-viewer/
+
+### The Collada file format
+
+### HTTP Multipart streaming
+The HTTP Multipart protocol is commonly used to upload files to a server or vice versa. The header contains
+
+### Project concept
+![](https://pasteboard.co/GW5dbsJ.png)
