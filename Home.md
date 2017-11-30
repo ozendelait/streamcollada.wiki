@@ -25,7 +25,6 @@ Next Meeting: 2017-12-04 12h15 Berl.Str
 ### The Collada file format
 
 ### HTTP Multipart streaming
-The HTTP Multipart protocol is commonly used to upload files to a server or vice versa. The header contains
-
+The HTTP Multipart protocol is commonly used to upload files to a server or vice versa.
 ### Project concept
 ![Concept image](https://pasteboard.co/GW5dbsJ.png)
