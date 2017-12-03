@@ -32,6 +32,7 @@ The client is also a NodeJS server.
 ![](https://pasteboard.co/GW5dbsJ.png)
 ### State of the art of streaming geometry data
 VRML:
+
 VRML features: Interactive animation, interactive sound, interactive lighting, 
 Streaming is difficult since you would have to download the whole mesh every time. However, there are frameworks trying to solve this problem by creating different LODs (level-of-detail) and a flexible LOD storage scheme
 X3D (Succesor of VRML):
