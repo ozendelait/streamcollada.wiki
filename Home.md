@@ -27,6 +27,8 @@ Next Meeting: 2017-12-04 12h15 Berl.Str
 ### HTTP Multipart streaming
 The HTTP Multipart protocol is commonly used to upload files to a server or vice versa.
 ### Project concept
+We use a NodeJS server to handle the requests simultaneously stored in a queue. As soon as he gets a request, he starts streaming the locally stored collada files.
+The client is also a NodeJS server.
 ![Concept image](https://pasteboard.co/GW5dbsJ.png)
 ### State of the art of streaming geometry data
 X3D, VRML
