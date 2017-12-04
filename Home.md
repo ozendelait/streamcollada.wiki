@@ -39,9 +39,11 @@ Streaming is difficult since you would have to download the whole mesh every tim
 X3D (Succesor of VRML):
 
 X3D features: multi-stage rendering, multi-texture rendering, shading with lightmap and normalmap, SSAO, CSM, Realtime Environment Reflection/Lighting
+
 X3D already supports multiple streaming methods which are the following: Anchor, Inline, LOD, LoadSensor, Script and Prototype nodes support successive retrieval of content once initial model is displayed
 
 O3D (open source JavaScript API created by Google):
 
-O3D features: Full featured 3D graphics engine which can be downloaded and ran through web browsers. It may load, render and transform models and their respective textures dynamically, using AJAX and/or COMET in real-time. No more traditional compilation  of source code is needed, since all necessary ressouces are loaded in real-time   
+O3D features: 
+Full featured 3D graphics engine which can be downloaded and ran through web browsers. It may load, render and transform models and their respective textures dynamically, using AJAX and/or COMET in real-time. No more traditional compilation  of source code is needed, since all necessary ressouces are loaded in real-time   
  
