@@ -26,7 +26,7 @@ Next Meeting: 2017-12-04 12h15 Berl.Str
 We use a NodeJS server to handle the requests simultaneously stored in a queue. The client sends a post request to the server, the server answers with multipart/form-data containing the locally stored collada file.
 The client is also a NodeJS server. Get request
 ![](https://pasteboard.co/GW5dbsJ.png)
-![test](http://pasteboard.co/GW5dbsJ.png)
+![test](https://raw.githubusercontent.com/ozendelait/streamcollada/master/wiki/concept.png)
 ### The Collada file format
 Collada is an open standard XML schema for exchanging assets between graphics applications. It supports physics, low-level lighting (ambient, point, directional, support), shader and animation
 
