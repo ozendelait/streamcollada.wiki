@@ -7,9 +7,9 @@ Web-Frontend to visualize streaming COLLADA 3D content. This work is sponsored b
 
 ### TODO Kevin:
 
-* Check support of zipped dae by using models with textures
+* Check support of zipped dae by using models with textures; fix memory leaks
 * Support obj files in addition to dae (only if little effort)
-* Check support paths as exported by blender
+* Check support paths as exported by blender; Check support for bone-animation (example file: https://github.com/alexmackey/threeJsBasicExamples/blob/master/Module3_MeshesAndGeometry/Demo06%20-colladaLoader/models/monster.dae)
 
 Next Meeting: 2017-12-04 12h15 Berl.Str
 
