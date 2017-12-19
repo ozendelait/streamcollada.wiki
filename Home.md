@@ -46,6 +46,10 @@ X3D already supports multiple streaming methods which are the following: Anchor,
 
 Currently, there is a french game developing company called 3dduo working on a VR MMORPG with the visualization software BS Contact which is based on X3D. The [software page](http://www.bitmanagement.com/) is still up, however, the [game homepage](http://www.leelh.com/) only shows a single image.
 
+X3D vs. Collada
+
+X3D is only supported by blender and 3DS Max via plugin while Collada is supported by a lot more programs too. However, X3D features programmable shaders, animation, user interaction like dragging and keyboard input, camera movement and linking of objects from different sources. Collada does support animation and programmable shaders, too. The other features that Collada lacks of are mostly easy to implement, eg. for the camera there is aleary an extension FCOLLADA which offers a variety of camera features.
+
 O3D (open source JavaScript API created by Google, outdated):
 
 O3D features: 
