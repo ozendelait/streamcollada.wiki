@@ -2,16 +2,15 @@ Web-Frontend to visualize streaming COLLADA 3D content. This work is sponsored b
 
 ### TODO Sascha:
 
-* Write Wiki summary on streaming of COLLADA Files using HTTP Multiparts
 * Prepare comparison x3d (proposed) streaming/VR functionallities vs. effort/changes to COLLADA necessary to support them
+* check Blender COLLADA exporter (working path export); find working COLLADA viewer application for cross-checking
 
 ### TODO Kevin:
 
-* Check support of zipped dae by using models with textures; fix memory leaks
 * Support obj files in addition to dae (only if little effort)
 * Check support paths as exported by blender; Check support for bone-animation (example file: https://github.com/alexmackey/threeJsBasicExamples/blob/master/Module3_MeshesAndGeometry/Demo06%20-colladaLoader/models/monster.dae)
 
-Next Meeting: 2017-12-04 12h15 Berl.Str
+Next Meeting: 2017-18-04 14h00 Skype
 
 ### Stream 3D geometry examples/RFC's:
 
