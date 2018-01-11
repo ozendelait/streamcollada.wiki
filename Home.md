@@ -31,6 +31,7 @@ Collada is an open standard XML schema for exchanging assets between graphics ap
 
 ### HTTP Multipart streaming
 The HTTP Multipart protocol is commonly used to upload files to a server or vice versa.
+To stream a Collada file efficiently, we seperate the file in different chunks, differentiating between static and dynamic chunks. The static chunks only need to be sent once since they don't change, but the dynamic chunks are to be streamed constantly because they might change anytime. For example in our animation a dynamic chink would be the position array and the whole material.
 
 ### State of the art of streaming geometry data
 VRML(outdated):
