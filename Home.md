@@ -10,7 +10,7 @@ Web-Frontend to visualize streaming COLLADA 3D content. This work is sponsored b
 * Support obj files in addition to dae (only if little effort)
 * Check support paths as exported by blender; Check support for bone-animation (example file: https://github.com/alexmackey/threeJsBasicExamples/blob/master/Module3_MeshesAndGeometry/Demo06%20-colladaLoader/models/monster.dae)
 
-Next Meeting: 2017-18-04 14h00 Skype
+Next Meeting: 2017-01-25 15h00 Skype
 
 ### Stream 3D geometry examples/RFC's:
 
