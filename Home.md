@@ -51,7 +51,7 @@ X3D vs. Collada
 X3D is only supported by blender and 3DS Max via plugin while Collada is supported by a lot more programs too. However, X3D features programmable shaders, animation, user interaction like dragging and keyboard input, camera movement and linking of objects from different sources. Collada does support animation and programmable shaders, too. The other features that Collada lacks of are mostly easy to implement, eg. for the camera there is aleary an extension FCOLLADA which offers a variety of camera features.
 
 Streaming/VR functionalities comparison
-![Comparison table](https://raw.githubusercontent.com/ozendelait/streamcollada/master/wiki/concept.png)
+![Comparison table](https://github.com/ozendelait/streamcollada/blob/master/wiki/Comparison.PNG)
 
 O3D (open source JavaScript API created by Google, outdated):
 
