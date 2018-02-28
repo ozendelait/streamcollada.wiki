@@ -30,7 +30,7 @@ Collada is an open standard XML schema for exchanging assets between graphics ap
 
 ### HTTP Multipart streaming
 The HTTP Multipart protocol is commonly used to upload files to a server or vice versa.
-To stream a Collada file efficiently, we seperate the file in different chunks, differentiating between static and dynamic chunks. The static chunks only need to be sent once since they don't change, but the dynamic chunks are to be streamed constantly because they might change anytime. For example in our animation a dynamic chink would be the position array and the whole material.
+To stream a Collada file efficiently, we separate the file in different chunks, differentiating between static and dynamic chunks. The static chunks only need to be sent once since they don't change, but the dynamic chunks are to be streamed constantly because they might change any time. For example in our animation a dynamic chink would be the position array and the whole material.
 
 ### State of the art of streaming geometry data
 VRML(outdated):
@@ -48,7 +48,7 @@ Currently, there is a french game developing company called 3dduo working on a V
 
 X3D vs. Collada
 
-X3D is only supported by blender and 3DS Max via plugin while Collada is supported by a lot more programs too. However, X3D features programmable shaders, animation, user interaction like dragging and keyboard input, camera movement and linking of objects from different sources. Collada does support animation and programmable shaders, too. The other features that Collada lacks of are mostly easy to implement, eg. for the camera there is aleary an extension FCOLLADA which offers a variety of camera features.
+X3D is only supported by blender and 3DS Max via plugin while Collada is supported by a lot more programs too. However, X3D features programmable shaders, animation, user interaction like dragging and keyboard input, camera movement and linking of objects from different sources. Collada does support animation and programmable shaders, too. The other features that Collada lacks of are mostly easy to implement, eg. for the camera there is already an extension FCOLLADA which offers a variety of camera features.
 
 Streaming/VR functionalities comparison
 ![Comparison table](https://github.com/ozendelait/streamcollada/blob/master/wiki/Comparison.PNG)
